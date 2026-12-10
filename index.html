@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#06202f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Ghawwas: Pearl Depths</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="xpbar"><div id="xpfill"></div></div>
+  <div id="hudrow"><span id="lvl">LV 1</span><span id="timer">00:00</span><span><span id="kills">0</span> foes</span></div>
+  <div id="inv"></div>
+  <button id="mutebtn" aria-label="Sound">♪</button>
+  <button id="pausebtn" aria-label="Pause">II</button>
+</div>
+
+<div id="menu" class="overlay">
+  <div class="panel">
+    <h1>GHAWWAS</h1>
+    <p class="sub">Pearl Depths</p>
+    <p>Dive. Survive 15 minutes. Bring the pearls home.</p>
+    <button id="start" class="big">Dive</button>
+    <p class="hint">Move: WASD / arrows, or drag anywhere on a phone.<br>Weapons fire on their own. Collect sea glass to level up.<br>At 15:00 the Tide Mother wakes. Defeat her to surface.</p>
+    <button class="mute">Sound on</button>
+    <p id="bestline" class="hint"></p>
+  </div>
+</div>
+
+<div id="levelup" class="overlay hidden">
+  <div class="panel">
+    <h2>Level up</h2>
+    <p class="hint">Choose one</p>
+    <div id="cards"></div>
+  </div>
+</div>
+
+<div id="pause" class="overlay hidden">
+  <div class="panel">
+    <h2>Paused</h2>
+    <div id="build"></div>
+    <button id="resume" class="big">Resume</button>
+    <button class="mute">Sound on</button>
+    <button id="quit">Give up</button>
+  </div>
+</div>
+
+<div id="end" class="overlay hidden">
+  <div class="panel">
+    <h2 id="endtitle"></h2>
+    <div id="stats"></div>
+    <button id="again" class="big">Dive again</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

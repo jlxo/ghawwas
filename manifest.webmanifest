@@ -1,0 +1,16 @@
+{
+  "name": "Ghawwas: Pearl Depths",
+  "short_name": "Ghawwas",
+  "description": "Dive, survive 15 minutes, bring the pearls home.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#06202f",
+  "theme_color": "#06202f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
